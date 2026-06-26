@@ -1,0 +1,41 @@
+[
+  {
+    "id": "bill_20260627_001",
+    "customer": { "name": "Nguyễn Văn An", "phone": "0905123456" },
+    "purchase_date": "2026-06-27T08:30:00Z",
+    "products": [
+      { "product_id": "prod_001", "product_name": "Thuốc trừ bệnh Anvil 5SC", "type": "chai", "quantity": 2, "price": 115000, "total": 230000 },
+      { "product_id": "prod_003", "product_name": "Thuốc trừ bệnh Carbenzim 50WP", "type": "gói", "quantity": 5, "price": 50000, "total": 250000 }
+    ],
+    "total_amount": 480000
+  },
+  {
+    "id": "bill_20260627_002",
+    "customer": null,
+    "purchase_date": "2026-06-27T10:15:00Z",
+    "products": [
+      { "product_id": "prod_002", "product_name": "Thuốc trừ cỏ Roundup 360SL", "type": "chai", "quantity": 1, "price": 155000, "total": 155000 }
+    ],
+    "total_amount": 155000
+  },
+  {
+    "id": "bill_20260626_001",
+    "customer": { "name": "Lê Văn Cường", "phone": "0978123345" },
+    "purchase_date": "2026-06-26T15:00:00Z",
+    "products": [
+      { "product_id": "prod_013", "product_name": "Phân bón NPK 20-20-15+TE", "type": "bao", "quantity": 3, "price": 430000, "total": 1290000 },
+      { "product_id": "prod_016", "product_name": "Phân Urea 46% (Đạm)", "type": "bao", "quantity": 2, "price": 350000, "total": 700000 }
+    ],
+    "total_amount": 1990000
+  },
+  {
+    "id": "bill_20260625_001",
+    "customer": { "name": "Trần Thị Bình", "phone": "0918987654" },
+    "purchase_date": "2026-06-25T09:45:00Z",
+    "products": [
+      { "product_id": "prod_008", "product_name": "Thuốc trừ bệnh Score 250SC", "type": "chai", "quantity": 1, "price": 120000, "total": 120000 },
+      { "product_id": "prod_009", "product_name": "Thuốc trừ sâu Actara 25WG", "type": "gói", "quantity": 3, "price": 78000, "total": 234000 }
+    ],
+    "total_amount": 354000
+  }
+]

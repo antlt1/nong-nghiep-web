@@ -1,0 +1,290 @@
+[
+  {
+    "id": "prod_001",
+    "name": "Thuốc trừ bệnh Anvil 5SC",
+    "type": "chai",
+    "formulation_type": "SC",
+    "concentrations": [
+      { "name": "Hexaconazole", "volume_value": 50, "volume_unit": "g/l" }
+    ],
+    "quantity": 50,
+    "description": "Thuốc trừ nấm bệnh phổ rộng, đặc trị rỉ sắt, lở cổ rễ, khô vằn trên lúa, cà phê, cao su.",
+    "price": 115000,
+    "images": [],
+    "notes": "Lắc đều trước khi pha. Phun ướt đều tán lá."
+  },
+  {
+    "id": "prod_002",
+    "name": "Thuốc trừ cỏ Roundup 360SL",
+    "type": "chai",
+    "formulation_type": "SL",
+    "concentrations": [
+      { "name": "Glyphosate", "volume_value": 360, "volume_unit": "g/l" }
+    ],
+    "quantity": 35,
+    "description": "Thuốc trừ cỏ chuyên dùng cho cà phê, cao su, lúa. Diệt cỏ hữu hiệu kể cả cỏ thân cứng.",
+    "price": 155000,
+    "images": [],
+    "notes": "Phun khi cỏ còn non. Tránh để thuốc bay sang cây trồng."
+  },
+  {
+    "id": "prod_003",
+    "name": "Thuốc trừ bệnh Carbenzim 50WP",
+    "type": "gói",
+    "formulation_type": "WP",
+    "concentrations": [
+      { "name": "Carbendazim", "volume_value": 50, "volume_unit": "%" }
+    ],
+    "quantity": 100,
+    "description": "Thuốc trừ nấm bệnh nội hấp, đặc trị thán thư, phấn trắng, héo rũ trên rau màu.",
+    "price": 50000,
+    "images": [],
+    "notes": "Có thể hỗn hợp với nhiều loại thuốc khác."
+  },
+  {
+    "id": "prod_004",
+    "name": "Thuốc trừ sâu Vibasu 48EC",
+    "type": "chai",
+    "formulation_type": "EC",
+    "concentrations": [
+      { "name": "Chlorpyrifos Ethyl", "volume_value": 480, "volume_unit": "g/l" }
+    ],
+    "quantity": 40,
+    "description": "Thuốc trừ sâu tiếp xúc, vị độc, đặc trị sâu cuốn lá, rầy nâu, sâu đục thân.",
+    "price": 125000,
+    "images": [],
+    "notes": "Mang đồ bảo hộ khi phun. Không phun trong nhà kín."
+  },
+  {
+    "id": "prod_005",
+    "name": "Thuốc trừ cỏ Gramoxone 20SL",
+    "type": "chai",
+    "formulation_type": "SL",
+    "concentrations": [
+      { "name": "Paraquat", "volume_value": 200, "volume_unit": "g/l" }
+    ],
+    "quantity": 60,
+    "description": "Thuốc trừ cỏ tiếp xúc, diệt cỏ nhanh trong 24-48h. Dùng cho lúa, rau màu, cây ăn quả.",
+    "price": 98000,
+    "images": [],
+    "notes": "Độc với người. Tuân thủ nghiêm ngặt liều lượng."
+  },
+  {
+    "id": "prod_006",
+    "name": "Thuốc trừ bệnh Amistar 250SC",
+    "type": "chai",
+    "formulation_type": "SC",
+    "concentrations": [
+      { "name": "Azoxystrobin", "volume_value": 250, "volume_unit": "g/l" }
+    ],
+    "quantity": 18,
+    "description": "Thuốc trừ nấm bệnh phổ rộng thế hệ mới, đặc trị đạo ôn, lem lép hạt, phấn trắng.",
+    "price": 230000,
+    "images": [],
+    "notes": "Luân phiên với các thuốc nhóm khác để tránh kháng thuốc."
+  },
+  {
+    "id": "prod_007",
+    "name": "Thuốc trừ sâu Regent 800WG",
+    "type": "gói",
+    "formulation_type": "WG",
+    "concentrations": [
+      { "name": "Fipronil", "volume_value": 800, "volume_unit": "g/kg" }
+    ],
+    "quantity": 80,
+    "description": "Thuốc trừ sâu đặc trị rầy nâu, rệp sáp, bọ trĩ, sâu đục bẹ trên lúa và cây trồng.",
+    "price": 65000,
+    "images": [],
+    "notes": "Rất độc với thủy sinh vật. Không xả nước thải ra ao hồ."
+  },
+  {
+    "id": "prod_008",
+    "name": "Thuốc trừ bệnh Score 250SC",
+    "type": "chai",
+    "formulation_type": "SC",
+    "concentrations": [
+      { "name": "Difenoconazole", "volume_value": 250, "volume_unit": "g/l" }
+    ],
+    "quantity": 28,
+    "description": "Thuốc trừ nấm nội hấp mạnh, đặc trị phấn trắng, thán thư, đốm lá trên cây ăn quả.",
+    "price": 120000,
+    "images": [],
+    "notes": "Phun khi bệnh mới xuất hiện để đạt hiệu quả cao nhất."
+  },
+  {
+    "id": "prod_009",
+    "name": "Thuốc trừ sâu Actara 25WG",
+    "type": "gói",
+    "formulation_type": "WG",
+    "concentrations": [
+      { "name": "Thiamethoxam", "volume_value": 250, "volume_unit": "g/kg" }
+    ],
+    "quantity": 65,
+    "description": "Thuốc trừ sâu nội hấp lưu dẫn, đặc trị rầy, rệp, bọ phấn, sâu xanh trên nhiều loại cây trồng.",
+    "price": 78000,
+    "images": [],
+    "notes": "Hiệu quả cao khi rầy rệp mới xuất hiện. Phun kỹ mặt dưới lá."
+  },
+  {
+    "id": "prod_010",
+    "name": "Thuốc trừ bệnh Daconil 500SC",
+    "type": "chai",
+    "formulation_type": "SC",
+    "concentrations": [
+      { "name": "Chlorothalonil", "volume_value": 500, "volume_unit": "g/l" }
+    ],
+    "quantity": 30,
+    "description": "Thuốc trừ nấm bệnh đa năng, đặc trị sương mai, đốm lá, thối trái trên cà chua, khoai tây.",
+    "price": 135000,
+    "images": [],
+    "notes": "Mang khẩu trang và kính bảo hộ khi phun."
+  },
+  {
+    "id": "prod_011",
+    "name": "Thuốc trừ sâu SecSaigon 25EC",
+    "type": "chai",
+    "formulation_type": "EC",
+    "concentrations": [
+      { "name": "Cypermethrin", "volume_value": 250, "volume_unit": "g/l" }
+    ],
+    "quantity": 45,
+    "description": "Thuốc trừ sâu tiếp xúc và vị độc, đặc trị sâu xanh, sâu khoang, bọ cánh cứng.",
+    "price": 90000,
+    "images": [],
+    "notes": "Không phun trực tiếp vào hoa khi cây đang ra hoa."
+  },
+  {
+    "id": "prod_012",
+    "name": "Thuốc trừ bệnh Topsin M 70WP",
+    "type": "gói",
+    "formulation_type": "WP",
+    "concentrations": [
+      { "name": "Thiophanate Methyl", "volume_value": 70, "volume_unit": "%" }
+    ],
+    "quantity": 55,
+    "description": "Thuốc trừ nấm nội hấp đặc trị phấn trắng, thối rễ, lở cổ rễ trên rau và cây công nghiệp.",
+    "price": 72000,
+    "images": [],
+    "notes": "Phun khi cây bắt đầu có triệu chứng bệnh."
+  },
+  {
+    "id": "prod_013",
+    "name": "Phân bón NPK 20-20-15+TE",
+    "type": "bao",
+    "formulation_type": "hạt",
+    "concentrations": [
+      { "name": "Đạm (N)", "volume_value": 20, "volume_unit": "%" },
+      { "name": "Lân (P2O5)", "volume_value": 20, "volume_unit": "%" },
+      { "name": "Kali (K2O)", "volume_value": 15, "volume_unit": "%" }
+    ],
+    "quantity": 12,
+    "description": "Phân bón đa lượng cân đối cho cà phê, hồ tiêu, cây ăn quả. Bón thúc lần 2 và lần 3.",
+    "price": 430000,
+    "images": [],
+    "notes": "Bón sau khi tưới nước hoặc khi đất ẩm."
+  },
+  {
+    "id": "prod_014",
+    "name": "Phân bón DAP 18-46-0 (Nhập khẩu)",
+    "type": "bao",
+    "formulation_type": "hạt",
+    "concentrations": [
+      { "name": "Đạm (N)", "volume_value": 18, "volume_unit": "%" },
+      { "name": "Lân (P2O5)", "volume_value": 46, "volume_unit": "%" }
+    ],
+    "quantity": 15,
+    "description": "Phân lân cao cấp, chuyên dùng bón lót cho lúa, cà phê, cao su thời kỳ kiến thiết cơ bản.",
+    "price": 450000,
+    "images": [],
+    "notes": "Bón lót trước khi trồng hoặc đầu mùa mưa."
+  },
+  {
+    "id": "prod_015",
+    "name": "Phân Kali Clorua (MOP) 60%",
+    "type": "bao",
+    "formulation_type": "hạt",
+    "concentrations": [
+      { "name": "Kali (K2O)", "volume_value": 60, "volume_unit": "%" }
+    ],
+    "quantity": 10,
+    "description": "Phân kali hàm lượng cao, thúc đẩy ra hoa đậu trái, tăng phẩm chất nông sản.",
+    "price": 390000,
+    "images": [],
+    "notes": "Trộn đều với đất trước khi bón."
+  },
+  {
+    "id": "prod_016",
+    "name": "Phân Urea 46% (Đạm)",
+    "type": "bao",
+    "formulation_type": "hạt",
+    "concentrations": [
+      { "name": "Đạm (N)", "volume_value": 46, "volume_unit": "%" }
+    ],
+    "quantity": 30,
+    "description": "Phân đạm urê chất lượng cao, tan nhanh, thúc đẩy sinh trưởng thân lá, xanh tốt.",
+    "price": 350000,
+    "images": [],
+    "notes": "Bón thúc, chia làm nhiều lần để tránh thất thoát."
+  },
+  {
+    "id": "prod_017",
+    "name": "Phân SA (Sunfat Đạm) 21%",
+    "type": "bao",
+    "formulation_type": "hạt",
+    "concentrations": [
+      { "name": "Đạm (N)", "volume_value": 21, "volume_unit": "%" },
+      { "name": "Lưu huỳnh (S)", "volume_value": 24, "volume_unit": "%" }
+    ],
+    "quantity": 22,
+    "description": "Phân đạm có chứa lưu huỳnh, cải thiện độ chua đất, thích hợp cho cây họ đậu và cây công nghiệp.",
+    "price": 330000,
+    "images": [],
+    "notes": "Bón thúc cho cây trồng ở vùng đất kiềm."
+  },
+  {
+    "id": "prod_018",
+    "name": "Phân hữu cơ Đầu Trâu 5-3-2",
+    "type": "bao",
+    "formulation_type": "hữu cơ",
+    "concentrations": [
+      { "name": "Đạm (N)", "volume_value": 5, "volume_unit": "%" },
+      { "name": "Lân (P2O5)", "volume_value": 3, "volume_unit": "%" },
+      { "name": "Kali (K2O)", "volume_value": 2, "volume_unit": "%" }
+    ],
+    "quantity": 25,
+    "description": "Phân hữu cơ vi sinh, cải tạo đất, tăng hệ vi sinh vật có lợi, bón cho rau sạch và cây ăn trái.",
+    "price": 270000,
+    "images": [],
+    "notes": "Bón lót hoặc bón thúc, tưới nước đủ ẩm sau khi bón."
+  },
+  {
+    "id": "prod_019",
+    "name": "Kích rễ N3M",
+    "type": "chai",
+    "formulation_type": "DD",
+    "concentrations": [
+      { "name": "NAA (Naphthalene Acetic Acid)", "volume_value": 4.5, "volume_unit": "g/l" },
+      { "name": "IBA (Indole Butyric Acid)", "volume_value": 1.5, "volume_unit": "g/l" }
+    ],
+    "quantity": 25,
+    "description": "Dung dịch kích thích ra rễ mạnh, phục hồi bộ rễ sau ngập úng, ghép cành, chiết cành.",
+    "price": 195000,
+    "images": [],
+    "notes": "Pha theo đúng liều lượng khuyến cáo trên bao bì."
+  },
+  {
+    "id": "prod_020",
+    "name": "Kích thích ra hoa Thiên Nông 9X",
+    "type": "gói",
+    "formulation_type": "SP",
+    "concentrations": [
+      { "name": "Kali Nitrat (KNO3)", "volume_value": 98, "volume_unit": "%" },
+      { "name": "Kali Photphat (KH2PO4)", "volume_value": 2, "volume_unit": "%" }
+    ],
+    "quantity": 200,
+    "description": "Kích thích ra hoa đồng loạt, tăng tỷ lệ đậu trái cho cà phê, sầu riêng, xoài, thanh long.",
+    "price": 38000,
+    "images": [],
+    "notes": "Phun vào giai đoạn cây chuẩn bị ra nụ. Không phun lúc trời nắng gắt."
+  }
+]

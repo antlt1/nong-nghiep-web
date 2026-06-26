@@ -1,0 +1,37 @@
+[
+  {
+    "id": "kh_001",
+    "name": "Nguyễn Văn An",
+    "phone": "0905123456",
+    "address": "Thôn 3, Xã Ea Kao, TP. Buôn Ma Thuột",
+    "debt": 0
+  },
+  {
+    "id": "kh_002",
+    "name": "Trần Thị Bình",
+    "phone": "0918987654",
+    "address": "Xã Hòa Phú, Huyện Krông Pắc, Đắk Lắk",
+    "debt": 150000
+  },
+  {
+    "id": "kh_003",
+    "name": "Lê Văn Cường",
+    "phone": "0978123345",
+    "address": "Thị trấn Krông Năng, Huyện Krông Năng",
+    "debt": 0
+  },
+  {
+    "id": "kh_004",
+    "name": "Trần Thị Minh Trang",
+    "phone": "0366876543",
+    "address": "Xã Ea Tul, Huyện Cư M'gar, Đắk Lắk",
+    "debt": 520000
+  },
+  {
+    "id": "kh_005",
+    "name": "Nguyễn Thị Hoa",
+    "phone": "0987654321",
+    "address": "125 Nguyễn Tất Thành, TP. Buôn Ma Thuột",
+    "debt": 0
+  }
+]

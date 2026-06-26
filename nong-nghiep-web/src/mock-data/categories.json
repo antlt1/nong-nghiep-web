@@ -1,0 +1,7 @@
+[
+  { "id": "phan-bon", "name": "Phân bón", "description": "Phân NPK, phân hữu cơ, phân vi sinh" },
+  { "id": "thuoc-tru-sau", "name": "Thuốc trừ sâu", "description": "Thuốc trừ sâu thế hệ mới, an toàn cho cây trồng" },
+  { "id": "thuoc-co", "name": "Thuốc cỏ", "description": "Diệt cỏ chọn lọc, không ảnh hưởng cây trồng" },
+  { "id": "thuoc-benh", "name": "Thuốc bệnh", "description": "Phòng trừ nấm bệnh, vi khuẩn trên cây" },
+  { "id": "kich-thich", "name": "Kích thích sinh trưởng", "description": "Kích rễ, ra hoa, đậu trái" }
+]
