@@ -4,6 +4,7 @@ const navItems = [
   { to: '/', label: 'Dashboard', icon: '📊' },
   { to: '/pos', label: 'Bán hàng', icon: '🛒' },
   { to: '/inventory', label: 'Kho hàng', icon: '📦' },
+  { to: '/lab', label: 'Phối thuốc', icon: '🧪' },
   { to: '/history', label: 'Lịch sử', icon: '📋' },
 ]
 

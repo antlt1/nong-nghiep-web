@@ -9,8 +9,20 @@ interface ProductFormProps {
 
 const emptyConcentration = (): Concentration => ({ name: '', volume_value: 0, volume_unit: 'g/l' })
 
-const productTypes = ['bao', 'chai', 'gói', 'can', 'phi']
+const productTypes = ['bao', 'chai', 'gói', 'can', 'phi'] as const
 const volumeUnits = ['g/l', 'g/kg', '%', 'ml', 'w/w']
+const usageTargets = [
+  { value: 'la', label: '🍃 Phun qua lá' },
+  { value: 'goc', label: '🪵 Tưới dưới gốc' },
+  { value: 'ca_hai', label: '🌿 Cả hai' },
+] as const
+
+const commonGroups = [
+  'Azole', 'Gốc Đồng', 'Strobilurin', 'Lân hữu cơ', 'Pyrethroid',
+  'Carbamate', 'Neonicotinoid', 'Dầu khoáng', 'Sinh học', 'Pyrazole',
+  'Auxin', 'Phân bón', 'Dẫn xuất Benzen', 'Dẫn xuất Pyridine',
+]
+const commonIncompatible = ['Gốc Đồng', 'Azole', 'Dầu khoáng', 'Gốc Lân', 'Gốc Lưu huỳnh', 'Strobilurin']
 
 export default function ProductForm({ product, onSubmit, onCancel }: ProductFormProps) {
   const [name, setName] = useState(product?.name ?? '')
@@ -24,6 +36,10 @@ export default function ProductForm({ product, onSubmit, onCancel }: ProductForm
   )
   const [description, setDescription] = useState(product?.description ?? '')
   const [price, setPrice] = useState(String(product?.price ?? ''))
+  const [usageTarget, setUsageTarget] = useState(product?.usage_target ?? 'la')
+  const [chemicalGroup, setChemicalGroup] = useState(product?.chemical_group ?? '')
+  const [incompatibleGroups, setIncompatibleGroups] = useState<string[]>(product?.incompatible_groups ?? [])
+  const [dosageGuide, setDosageGuide] = useState(product?.dosage_guide ?? '')
   const [notes, setNotes] = useState(product?.notes ?? '')
 
   const addConcentration = () => setConcentrations([...concentrations, emptyConcentration()])
@@ -38,6 +54,12 @@ export default function ProductForm({ product, onSubmit, onCancel }: ProductForm
     setConcentrations(updated)
   }
 
+  const toggleIncompatible = (group: string) => {
+    setIncompatibleGroups((prev) =>
+      prev.includes(group) ? prev.filter((g) => g !== group) : [...prev, group]
+    )
+  }
+
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault()
     onSubmit({
@@ -49,6 +71,10 @@ export default function ProductForm({ product, onSubmit, onCancel }: ProductForm
       description: description.trim(),
       price: Number(price),
       images: product?.images ?? [],
+      usage_target: usageTarget,
+      chemical_group: chemicalGroup.trim(),
+      incompatible_groups: incompatibleGroups,
+      dosage_guide: dosageGuide.trim(),
       notes: notes.trim(),
     })
   }
@@ -106,6 +132,58 @@ export default function ProductForm({ product, onSubmit, onCancel }: ProductForm
           <label className="block text-sm font-medium text-gray-700 mb-1">Tồn kho</label>
           <input type="number" value={quantity} onChange={(e) => setQuantity(e.target.value)} placeholder="Để trống nếu không giới hạn"
             className="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm focus:ring-2 focus:ring-green-500 focus:border-transparent outline-none" />
+        </div>
+      </div>
+
+      <div>
+        <label className="block text-sm font-medium text-gray-700 mb-2">Cách sử dụng</label>
+        <div className="flex gap-2">
+          {usageTargets.map((t) => (
+            <button key={t.value} type="button" onClick={() => setUsageTarget(t.value)}
+              className={`px-4 py-2 rounded-lg text-sm font-medium border transition-colors ${
+                usageTarget === t.value
+                  ? 'border-green-500 bg-green-50 text-green-700'
+                  : 'border-gray-200 text-gray-600 hover:border-gray-300'
+              }`}>
+              {t.label}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <div className="grid grid-cols-2 gap-4">
+        <div>
+          <label className="block text-sm font-medium text-gray-700 mb-1">Nhóm gốc thuốc</label>
+          <input value={chemicalGroup} onChange={(e) => setChemicalGroup(e.target.value)} placeholder="VD: Azole, Gốc Đồng..."
+            list="group-list"
+            className="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm focus:ring-2 focus:ring-green-500 focus:border-transparent outline-none" />
+          <datalist id="group-list">
+            {commonGroups.map((g) => <option key={g} value={g} />)}
+          </datalist>
+        </div>
+        <div>
+          <label className="block text-sm font-medium text-gray-700 mb-1">Liều lượng hướng dẫn</label>
+          <input value={dosageGuide} onChange={(e) => setDosageGuide(e.target.value)} placeholder="VD: 20ml cho bình 25 lít"
+            className="w-full px-3 py-2 border border-gray-300 rounded-lg text-sm focus:ring-2 focus:ring-green-500 focus:border-transparent outline-none" />
+        </div>
+      </div>
+
+      <div>
+        <label className="block text-sm font-medium text-gray-700 mb-2">Nhóm không được phối cùng</label>
+        <div className="flex flex-wrap gap-2">
+          {commonIncompatible.map((g) => {
+            const selected = incompatibleGroups.includes(g)
+            return (
+              <button key={g} type="button" onClick={() => toggleIncompatible(g)}
+                className={`px-3 py-1.5 rounded-lg text-xs font-medium border transition-colors ${
+                  selected
+                    ? 'bg-red-50 border-red-300 text-red-600'
+                    : 'border-gray-200 text-gray-500 hover:border-gray-300'
+                }`}>
+                {selected ? '✕ ' : '+ '}{g}
+              </button>
+            )
+          })}
         </div>
       </div>
 

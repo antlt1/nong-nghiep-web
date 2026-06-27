@@ -5,6 +5,7 @@ import Dashboard from './pages/Dashboard'
 import Inventory from './pages/Inventory'
 import POS from './pages/POS'
 import History from './pages/History'
+import MixingLab from './pages/MixingLab'
 import NotFound from './pages/NotFound'
 
 export default function App() {
@@ -17,6 +18,7 @@ export default function App() {
           <Route path="inventory" element={<Inventory />} />
           <Route path="pos" element={<POS />} />
           <Route path="history" element={<History />} />
+          <Route path="lab" element={<MixingLab />} />
         </Route>
         <Route path="*" element={<NotFound />} />
       </Routes>

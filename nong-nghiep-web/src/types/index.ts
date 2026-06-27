@@ -14,6 +14,10 @@ export interface Product {
   description: string
   price: number
   images: string[]
+  usage_target: 'la' | 'goc' | 'ca_hai'
+  chemical_group: string
+  incompatible_groups: string[]
+  dosage_guide: string
   notes: string
 }
 

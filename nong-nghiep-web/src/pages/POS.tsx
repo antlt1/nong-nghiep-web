@@ -123,10 +123,18 @@ export default function POS() {
                   className="text-left p-4 rounded-xl border border-gray-200 hover:border-green-400 hover:shadow-sm transition-all"
                 >
                   <p className="font-medium text-gray-800 text-sm line-clamp-2">{p.name}</p>
-                  <p className="text-xs text-gray-400 mt-1">
-                    {(p.concentrations ?? []).map((c) => `${c.name} ${c.volume_value}${c.volume_unit}`).join(', ')}
-                  </p>
-                  <p className="text-sm font-bold text-green-600 mt-2">{formatCurrency(p.price)}</p>
+                  <div className="flex flex-wrap gap-1 mt-1">
+                    <span className={`text-[10px] px-1.5 py-0.5 rounded font-medium ${
+                      p.usage_target === 'goc' ? 'bg-amber-100 text-amber-700' :
+                      p.usage_target === 'ca_hai' ? 'bg-blue-100 text-blue-700' :
+                      'bg-green-100 text-green-700'
+                    }`}>
+                      {p.usage_target === 'goc' ? '🪵 Gốc' : p.usage_target === 'ca_hai' ? '🌿 Cả hai' : '🍃 Lá'}
+                    </span>
+                    <span className="text-[10px] px-1.5 py-0.5 rounded bg-gray-100 text-gray-500">{p.chemical_group}</span>
+                  </div>
+                  <p className="text-xs text-green-600 font-medium mt-1">{p.dosage_guide ?? ''}</p>
+                  <p className="text-sm font-bold text-green-700 mt-1">{formatCurrency(p.price)}</p>
                   <p className="text-xs text-gray-400">{p.type} {p.quantity !== null ? `· Tồn: ${p.quantity}` : '· Không giới hạn'}</p>
                 </button>
               ))}
